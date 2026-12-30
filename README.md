@@ -26,3 +26,8 @@ Interactive Excel sales dashboard built with Power Query, Macros, Data Model, an
 ## How to Explore
 1. Download 'Superstore_Sales_Dashboard.xlsx' from this repository.
 2. Open it in desktop Excel and use the slicers on the left panel to filter the visuals.
+
+## Dataset & Refresh Note
+- **Source:** Superstore Sales Dataset ('train.csv') from [Kaggle](https://www.kaggle.com/datasets/rohitsahoo/sales-forecasting/data) (not uploaded to this repository).
+- **Offline Viewing:** Cached visuals and slicers in 'Superstore Sales Dashboard.xlsm' work out of the box.
+- **Refreshing Queries:** Because Power Query references a local file path, clicking **Refresh All** will prompt a source error until relinked to your local 'train.csv'.
